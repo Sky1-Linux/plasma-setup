@@ -1,0 +1,6 @@
+plasma-setup (6.5.4-1sky1) sid; urgency=medium
+
+  * Initial Sky1 Linux package
+  * Built from KDE Plasma 6.5.4 release
+
+ -- Sky1 Linux <info@sky1-linux.org>  Mon, 13 Jan 2026 02:00:00 +0000

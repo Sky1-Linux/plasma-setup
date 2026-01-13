@@ -1,0 +1,37 @@
+Source: plasma-setup
+Section: kde
+Priority: optional
+Maintainer: Sky1 Linux <info@sky1-linux.org>
+Build-Depends: debhelper-compat (= 13),
+               cmake,
+               extra-cmake-modules,
+               pkg-config,
+               qt6-base-dev,
+               qt6-declarative-dev,
+               qt6-svg-dev,
+               libkf6auth-dev,
+               libkf6coreaddons-dev,
+               libkf6i18n-dev,
+               libkf6package-dev,
+               libkf6config-dev,
+               libkscreen-dev,
+               plasma-workspace-dev
+Standards-Version: 4.6.2
+Homepage: https://invent.kde.org/plasma/plasma-setup
+
+Package: plasma-setup
+Architecture: arm64
+Depends: ${shlibs:Depends},
+         ${misc:Depends},
+         sddm,
+         plasma-workspace
+Description: KDE Plasma initial system setup wizard
+ Plasma Setup provides an out-of-the-box experience for new systems,
+ guiding users through initial configuration including:
+  - User account creation
+  - Language selection
+  - Keyboard layout selection
+  - Time zone selection
+  - Network configuration
+ .
+ This is intended for OEM installations where no user account exists yet.

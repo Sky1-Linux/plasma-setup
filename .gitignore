@@ -1,13 +1,10 @@
-# SPDX-License-Identifier: CC0-1.0
-# SPDX-FileCopyrightText: none
-
-.cache/
-.idea/
-.vscode/
-
-.clang-format
-.qmlls.ini
-
-build*/
-
-compile_commands.json
+# Build artifacts
+obj-*/
+debian/.debhelper/
+debian/debhelper-build-stamp
+debian/files
+debian/*.debhelper.log
+debian/*.postinst.debhelper
+debian/*.postrm.debhelper
+debian/*.substvars
+debian/plasma-setup/
